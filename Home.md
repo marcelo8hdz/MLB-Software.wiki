@@ -13,3 +13,8 @@ Respeto
 Transparencia 
 	
 Nombre: MLB Software
+
+Equipo:
+Administrador: Luis Larios
+Documentación: Brian Salomon
+Entrevistador: Marcelo Hernandez
