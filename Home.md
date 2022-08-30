@@ -3,7 +3,7 @@ Welcome to the MLB-Software wiki!
 
 Visión: Desarrollar software trabajando de la mano con diversas empresas de carácter multinacional de gran impacto.
 
-Misión: Desarrollar software eficiente, siguiendo los estándares de programación. Esto con su debida documentación. Este software seguirá todos los más altos estándares de la ingeniería de software tanto en su eficacia, como en su facilidad de manutención, debido a su documentación.
+Misión: MLB busca proveer a nuestros clientes software de la mayor calidad, relevante, que te ayude a sobresalir y brinde alto rendimiento de manera constante. En MLB buscamos asesorarte para responder de manera rápida y efectiva a las necesidades de tu cliente e industria.
 
 Valores:
 Eficacia: Crear software sin errores en su desarrollo, aprovechando cada recurso y tiempo invertido con maxima eficiencia.
